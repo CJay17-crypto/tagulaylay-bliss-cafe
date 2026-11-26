@@ -127,3 +127,87 @@ section a:hover {
 .footer a:hover {
     text-decoration: underline;
 }
+
+.menu-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.menu-card {
+    width: 260px;
+    background-color: #FFF7EA;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    color: #754C32;
+    margin: 15px 10px 8px;
+}
+
+.menu-card p {
+    padding: 0 12px;
+    font-size: 14px;
+}
+
+.menu-card h4 {
+    color: #C97855;
+    font-size: 18px;
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery-container img {
+    width: 30%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .gallery-container img {
+        width: 45%;
+        height: 160px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .gallery-container img {
+        width: 100%;
+        height: 220px;
+    }
+}
+
+.announcement-card {
+    background-color: #FFF7EA;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.announcement-card h3 {
+    color: #754C32;
+    margin-top: 0;
+}
+
+.announcement-card p {
+    line-height: 1.7;
+}
